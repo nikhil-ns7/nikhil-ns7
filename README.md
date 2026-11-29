@@ -23,4 +23,4 @@ I build data analytics and machine learning projects. My work includes exploring
 
 ## Contact
 
-**Email** · `nikhilns718@gmail.com` · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=nikhilns718%40gmail.com) · [LinkedIn](https://www.linkedin.com/in/nikhil-ns)
+<p><a href="https://www.linkedin.com/in/nikhil-ns"><img align="right" src="https://raw.githubusercontent.com/nikhil-ns7/nikhil-ns7/main/assets/linkedin.svg" alt="LinkedIn" width="69" height="20"></a><strong>Email</strong> · <code>nikhilns718@gmail.com</code> · <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nikhilns718%40gmail.com">Compose in Gmail</a></p>
