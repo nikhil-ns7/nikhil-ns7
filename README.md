@@ -24,3 +24,5 @@ I build data analytics and machine learning projects. My work includes exploring
 ## Contact
 
 **Email** · `nikhilns718@gmail.com` · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=nikhilns718%40gmail.com)
+
+[LinkedIn](https://www.linkedin.com/in/nikhil-ns)
